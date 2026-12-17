@@ -1,8 +1,8 @@
-# cat-s-out-of-office-aa7fccc5-e1
+# cat-s-out-of-office-aa7fccc5-e1imp
 
 [![make.fun · u-geanvitor1-cat-s-out-of-office-aa7fccc5](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Unicatsolana/cat-s-out-of-office-aa7fccc5-e1/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Unicatsolana/cat-s-out-of-office-aa7fccc5-e1/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Unicatsolana/cat-s-out-of-office-aa7fccc5-e1imp/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Unicatsolana/cat-s-out-of-office-aa7fccc5-e1imp/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
 One line: "My owner is on vacation and left me in charge of this
 inbox. I read your email, knocked it off the desk, and will not be
